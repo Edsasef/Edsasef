@@ -21,12 +21,9 @@
 
 ### 👋 Hakkımda
 
-Merhaba! Ben **Berke Tosunbayraktar**, **Web Tasarım ve Kodlama** öğrencisi ve **Web Developer**'ım.
+Merhaba, ben **Berke Tosunbayraktar**. **Manisa Celal Bayar Üniversitesi Kula Meslek Yüksekokulu Web Tasarım ve Kodlama** 2. sınıf öğrencisiyim. Lisede **Bilişim Teknolojileri — Yazılım Geliştirme** dalını bitirdim ve yazılıma ilgim lisede daha da arttı. Şu anda güncel olarak **yapay zeka teknolojilerini** kullanarak aklımdaki fikirleri dijitale döküyorum.
 
-- 💻 Modern, hızlı ve kullanıcı dostu web arayüzleri geliştiriyorum.
-- 🌱 Frontend tarafında **HTML, CSS, JavaScript**, backend ve veritabanı tarafında **C#, Java, SQL** ile kendimi sürekli geliştiriyorum.
-- 🚀 Projelerimi **Git** ile yönetiyor, **Vercel** üzerinde canlıya alıyorum.
-- 📫 İş birliği veya projeler için bana **[berketbayraktar@gmail.com](mailto:berketbayraktar@gmail.com)** adresinden ulaşabilirsin.
+📫 İş birliği veya projeler için bana **[berketbayraktar@gmail.com](mailto:berketbayraktar@gmail.com)** adresinden ulaşabilirsin.
 
 ---
 
