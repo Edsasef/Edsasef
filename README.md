@@ -9,7 +9,7 @@
   <a href="https://x.com/BerkeTosunbayr1" target="_blank">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="https://instagram.com/berketbayrak" target="_blank">
+  <a href="https://instagram.com/berketosunbayraktar41" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="mailto:berketbayraktar@gmail.com">
