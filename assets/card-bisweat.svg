@@ -1,0 +1,57 @@
+<svg width="480" height="232" viewBox="0 0 480 232" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BiSweat — Spor Sweatshirt Tasarım ve E-Ticaret Platformu">
+  <defs>
+    <linearGradient id="bg-bisweat" x1="0" y1="0" x2="480" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141923" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <radialGradient id="glow-bisweat" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 28) rotate(140) scale(210 130)">
+      <stop offset="0%" stop-color="#E6481E" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#E6481E" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip-bisweat">
+      <rect x="0.5" y="0.5" width="479" height="231" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-bisweat)">
+    <rect x="0.5" y="0.5" width="479" height="231" rx="14" fill="url(#bg-bisweat)" />
+    <rect x="0.5" y="0.5" width="479" height="231" rx="14" fill="url(#glow-bisweat)" />
+    <rect x="0" y="0" width="480" height="3.5" fill="#E6481E" />
+  </g>
+  <rect x="0.75" y="0.75" width="478.5" height="230.5" rx="14" stroke="#30363D" stroke-width="1.5" />
+
+  <!-- Top Row: Category Badge & Link Label -->
+  <rect x="24" y="24" width="176" height="24" rx="6" fill="#E6481E" fill-opacity="0.14" stroke="#E6481E" stroke-opacity="0.45" />
+  <circle cx="37" cy="36" r="3.5" fill="#E6481E" />
+  <text x="48" y="40" fill="#FF8C6B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.4">FULL-STACK · .NET 10</text>
+
+  <text x="456" y="40" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">Edsasef/BiSweat</text>
+
+  <!-- Title -->
+  <text x="24" y="84" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.3">BiSweat</text>
+
+  <!-- Description (2 lines) -->
+  <text x="24" y="114" fill="#9EAAB7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Spor sweatshirt tasarım stüdyosu (HTML5 Canvas), QR 3D Secure</text>
+  <text x="24" y="135" fill="#9EAAB7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">ödeme portalı ve Chart.js gömülü admin paneliyle e-ticaret sistemi.</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="162" x2="456" y2="162" stroke="#21262D" stroke-width="1" />
+
+  <!-- Tech Stack Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="500">
+    <rect x="24" y="179" width="96" height="26" rx="6" fill="#161B22" stroke="#30363D" />
+    <text x="72" y="196" text-anchor="middle" fill="#C9D1D9">ASP.NET 10</text>
+
+    <rect x="128" y="179" width="64" height="26" rx="6" fill="#161B22" stroke="#30363D" />
+    <text x="160" y="196" text-anchor="middle" fill="#C9D1D9">SQLite</text>
+
+    <rect x="200" y="179" width="66" height="26" rx="6" fill="#161B22" stroke="#30363D" />
+    <text x="233" y="196" text-anchor="middle" fill="#C9D1D9">Canvas</text>
+
+    <rect x="274" y="179" width="76" height="26" rx="6" fill="#161B22" stroke="#30363D" />
+    <text x="312" y="196" text-anchor="middle" fill="#C9D1D9">Chart.js</text>
+  </g>
+
+  <!-- Action Indicator -->
+  <text x="456" y="196" text-anchor="end" fill="#FF8C6B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Depoyu Aç ↗</text>
+</svg>
