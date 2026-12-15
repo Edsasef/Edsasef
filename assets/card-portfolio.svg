@@ -25,7 +25,7 @@
   <circle cx="37" cy="36" r="3.5" fill="#38BDF8" />
   <text x="48" y="40" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.4">PORTFÖY · TR / EN</text>
 
-  <text x="456" y="40" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">berke-tosunbayraktar-portfolio</text>
+  <text x="456" y="40" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">edsasef.github.io</text>
 
   <!-- Title -->
   <text x="24" y="84" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.3">Kişisel Portföy</text>
@@ -53,5 +53,5 @@
   </g>
 
   <!-- Action Indicator -->
-  <text x="456" y="196" text-anchor="end" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Depoyu Aç ↗</text>
+  <text x="456" y="196" text-anchor="end" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Canlı Site ↗</text>
 </svg>

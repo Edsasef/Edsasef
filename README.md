@@ -88,12 +88,15 @@ Merhaba, ben **Berke Tosunbayraktar**. **Manisa Celal Bayar Üniversitesi Kula M
         </a>
       </td>
       <td width="50%" align="center" valign="top">
-        <a href="https://github.com/Edsasef/berke-tosunbayraktar-portfolio" target="_blank">
+        <a href="https://edsasef.github.io/berke-tosunbayraktar-portfolio/" target="_blank">
           <img src="./assets/card-portfolio.svg" alt="Berke Tosunbayraktar — Kişisel Portföy" width="100%" />
         </a>
         <br />
+        <a href="https://edsasef.github.io/berke-tosunbayraktar-portfolio/" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub%20Pages-Canl%C4%B1%20Site-0284C7?style=flat-square&logo=githubpages&logoColor=white" alt="Portföy Canlı Site" />
+        </a>
         <a href="https://github.com/Edsasef/berke-tosunbayraktar-portfolio" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-Kaynak%20Kod-0284C7?style=flat-square&logo=github&logoColor=white" alt="Portföy Kaynak Kod" />
+          <img src="https://img.shields.io/badge/GitHub-Kaynak%20Kod-161B22?style=flat-square&logo=github&logoColor=white" alt="Portföy Kaynak Kod" />
         </a>
       </td>
     </tr>
