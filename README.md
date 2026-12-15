@@ -29,7 +29,7 @@
 
 ### 👨‍💻 Hakkımda
 
-Merhaba, ben **Berke Tosunbayraktar**. **Manisa Celal Bayar Üniversitesi Kula Meslek Yüksekokulu Web Tasarım ve Kodlama** 2. sınıf öğrencisiyim. Lisede **Bilişim Teknolojileri – Yazılım Geliştirme** dalını bitirdim ve yazılıma ilgim lisede daha da arttı. Şu anda güncel olarak **yapay zeka teknolojilerini** kullanarak aklımdaki fikirleri dijitale döküyorum.
+Merhaba, ben **Berke Tosunbayraktar**. **Manisa Celal Bayar Üniversitesi Kula Meslek Yüksekokulu Web Tasarım ve Kodlama** 2. sınıf öğrencisiyim. Lisede **Bilişim Teknolojileri — Yazılım Geliştirme** dalını bitirdim ve yazılıma ilgim lisede daha da arttı. Şu anda güncel olarak **yapay zeka teknolojilerini** kullanarak aklımdaki fikirleri dijitale döküyorum.
 
 - 🎓 **Eğitim:** MCBÜ Kula MYO — Web Tasarım ve Kodlama *(2025 – Devam)* &bull; Kartepe MTAL — Yazılım Geliştirme *(2020 – 2024)*
 - 💼 **Deneyim:** IT Stajyeri @ **POSCO ASSAN TST** *(2023 – 2024)*
@@ -41,7 +41,7 @@ Merhaba, ben **Berke Tosunbayraktar**. **Manisa Celal Bayar Üniversitesi Kula M
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,cs,dotnet,sqlite,mysql,git,vercel,vscode,visualstudio&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,cs,java,mysql,git,vercel,vscode,visualstudio&theme=dark" alt="Tech Stack" />
   </a>
 </div>
 
@@ -49,59 +49,56 @@ Merhaba, ben **Berke Tosunbayraktar**. **Manisa Celal Bayar Üniversitesi Kula M
 
 ### 🚀 Öne Çıkan Projeler
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%" align="center" valign="top">
-        <a href="https://github.com/Edsasef/BiSweat" target="_blank">
-          <img src="./assets/card-bisweat.svg" alt="BiSweat — Spor Sweatshirt Tasarım ve E-Ticaret Platformu" width="100%" />
-        </a>
-        <br />
-        <a href="https://github.com/Edsasef/BiSweat" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-Kaynak%20Kod-161B22?style=flat-square&logo=github&logoColor=white" alt="BiSweat Kaynak Kod" />
-        </a>
-      </td>
-      <td width="50%" align="center" valign="top">
-        <a href="https://asgaryayazilim.vercel.app" target="_blank">
-          <img src="./assets/card-asgarya.svg" alt="Aşgarya Yazılım — Kurumsal Dijital Ajans Web Sitesi" width="100%" />
-        </a>
-        <br />
-        <a href="https://asgaryayazilim.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/Vercel-Canl%C4%B1%20Demo-FF6B00?style=flat-square&logo=vercel&logoColor=white" alt="Aşgarya Yazılım Canlı Demo" />
-        </a>
-        <a href="https://github.com/Edsasef/asgarya-yazilim" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-Kaynak%20Kod-161B22?style=flat-square&logo=github&logoColor=white" alt="Aşgarya Yazılım Kaynak Kod" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" align="center" valign="top">
-        <a href="https://figurbaz.vercel.app" target="_blank">
-          <img src="./assets/card-figurbaz.svg" alt="FİGÜRBaz — Koleksiyon Figür E-Ticaret Vitrini" width="100%" />
-        </a>
-        <br />
-        <a href="https://figurbaz.vercel.app" target="_blank">
-          <img src="https://img.shields.io/badge/Vercel-Canl%C4%B1%20Demo-D97706?style=flat-square&logo=vercel&logoColor=white" alt="FİGÜRBaz Canlı Demo" />
-        </a>
-        <a href="https://github.com/Edsasef/figurbaz" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-Kaynak%20Kod-161B22?style=flat-square&logo=github&logoColor=white" alt="FİGÜRBaz Kaynak Kod" />
-        </a>
-      </td>
-      <td width="50%" align="center" valign="top">
-        <a href="https://edsasef.github.io/berke-tosunbayraktar-portfolio/" target="_blank">
-          <img src="./assets/card-portfolio.svg" alt="Berke Tosunbayraktar — Kişisel Portföy" width="100%" />
-        </a>
-        <br />
-        <a href="https://edsasef.github.io/berke-tosunbayraktar-portfolio/" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub%20Pages-Canl%C4%B1%20Site-0284C7?style=flat-square&logo=githubpages&logoColor=white" alt="Portföy Canlı Site" />
-        </a>
-        <a href="https://github.com/Edsasef/berke-tosunbayraktar-portfolio" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-Kaynak%20Kod-161B22?style=flat-square&logo=github&logoColor=white" alt="Portföy Kaynak Kod" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>👕 <a href="https://github.com/Edsasef/BiSweat">BiSweat</a></h4>
+      <p>ASP.NET Core MVC tabanlı spor sweatshirt e-ticaret, tasarım stüdyosu, Tosun Bank mobil onay ve admin paneli.</p>
+      <p>
+        <code>C#</code> <code>ASP.NET Core MVC</code> <code>HTML/CSS/JS</code> <code>Render</code>
+      </p>
+      <p>
+        <a href="https://bisweat.onrender.com" target="_blank"><strong>Canlı Demo ↗</strong></a> &nbsp;&bull;&nbsp;
+        <a href="https://github.com/Edsasef/BiSweat" target="_blank">Kaynak Kod</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌐 <a href="https://github.com/Edsasef/asgarya-yazilim">Asgarya Yazılım</a></h4>
+      <p>Dijital ajans ve yazılım ekibi için geliştirilen modern, responsive kurumsal web sitesi.</p>
+      <p>
+        <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Vercel</code>
+      </p>
+      <p>
+        <a href="https://asgarya-yazilim.vercel.app" target="_blank"><strong>Canlı Demo ↗</strong></a> &nbsp;&bull;&nbsp;
+        <a href="https://github.com/Edsasef/asgarya-yazilim" target="_blank">Kaynak Kod</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛒 <a href="https://github.com/Edsasef/figurbaz">Figürbaz</a></h4>
+      <p>Koleksiyon figürleri için tasarlanan modern e-ticaret arayüzü ve ürün vitrini projesi.</p>
+      <p>
+        <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Vercel</code>
+      </p>
+      <p>
+        <a href="https://figurbaz.vercel.app" target="_blank"><strong>Canlı Demo ↗</strong></a> &nbsp;&bull;&nbsp;
+        <a href="https://github.com/Edsasef/figurbaz" target="_blank">Kaynak Kod</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>💼 <a href="https://github.com/Edsasef/berke-tosunbayraktar-portfolio">Kişisel Portföy</a></h4>
+      <p>React, TypeScript ve Vite ile geliştirilmiş çift dilli (TR/EN) kişisel portföy sitesi.</p>
+      <p>
+        <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>GitHub Pages</code>
+      </p>
+      <p>
+        <a href="https://edsasef.github.io/berke-tosunbayraktar-portfolio/" target="_blank"><strong>Canlı Demo ↗</strong></a> &nbsp;&bull;&nbsp;
+        <a href="https://github.com/Edsasef/berke-tosunbayraktar-portfolio" target="_blank">Kaynak Kod</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
